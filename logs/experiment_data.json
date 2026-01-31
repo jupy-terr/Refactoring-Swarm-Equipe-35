@@ -1,445 +1,159 @@
 [
     {
-        "id": "ea047a13-83ba-458f-8136-3fb19e603b9e",
-        "timestamp": "2026-01-06T23:31:12.434928",
+        "id": "test-id-1",
+        "timestamp": "2024-01-31T11:00:00",
         "agent": "System",
         "model": "bootstrap",
         "action": "STARTUP",
         "details": {
-            "message": "Target: sandbox"
+            "message": "Test"
         },
         "status": "SUCCESS"
     },
     {
-        "id": "2edbfc4f-13f9-4159-9aa2-3d6ec2e688fc",
-        "timestamp": "2026-01-06T23:31:14.317583",
+        "id": "test-id-2",
+        "timestamp": "2024-01-31T11:01:00",
         "agent": "Auditor",
         "model": "pylint",
         "action": "CODE_ANALYSIS",
         "details": {
-            "file_analyzed": "sandbox\\bad_code.py",
-            "input_prompt": "Analyse du fichier sandbox\\bad_code.py",
-            "output_response": "************* Module bad_code\nsandbox\\bad_code.py:4:0: W0311: Bad indentation. Found 2 spaces, expected 4 (bad-indentation)\nsandbox\\bad_code.py:5:0: W0311: Bad indentation. Found 2 spaces, expected 4 (bad-indentation)\nsandbox\\bad_code.py:6:0: W0311: Bad indentation. Found 2 spaces, expected 4 (bad-indentation)\n\n-------------------------------------------------------------------\nYour code has been rated at 4.00/10 (previous run: 10.00/10, -6.00)\n\n",
-            "issues_found": 3
+            "file_analyzed": "test.py",
+            "input_prompt": "Analyse",
+            "output_response": "Résultat"
         },
         "status": "SUCCESS"
     },
     {
-        "id": "12842962-15b5-4394-a747-eb55ef91563b",
-        "timestamp": "2026-01-06T23:31:15.960780",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\hello.py",
-            "input_prompt": "Analyse du fichier sandbox\\hello.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "ca778639-129d-4d5e-adbb-2c4c3011be68",
-        "timestamp": "2026-01-06T23:31:17.678788",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\test_bad.py",
-            "input_prompt": "Analyse du fichier sandbox\\test_bad.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "aa057cc6-c6c4-4392-9827-842f4bf574ac",
-        "timestamp": "2026-01-06T23:31:19.161948",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\test_hello.py",
-            "input_prompt": "Analyse du fichier sandbox\\test_hello.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "7c0e8b71-1189-4441-bd3e-1ed5687f014b",
-        "timestamp": "2026-01-06T23:31:55.635814",
-        "agent": "System",
-        "model": "bootstrap",
-        "action": "STARTUP",
-        "details": {
-            "message": "Target: sandbox"
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "499d40ae-0577-4db8-9762-e7bd97f6cf21",
-        "timestamp": "2026-01-06T23:31:57.255205",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\bad_code.py",
-            "input_prompt": "Analyse du fichier sandbox\\bad_code.py",
-            "output_response": "************* Module bad_code\nsandbox\\bad_code.py:4:0: W0311: Bad indentation. Found 2 spaces, expected 4 (bad-indentation)\nsandbox\\bad_code.py:5:0: W0311: Bad indentation. Found 2 spaces, expected 4 (bad-indentation)\nsandbox\\bad_code.py:6:0: W0311: Bad indentation. Found 2 spaces, expected 4 (bad-indentation)\n\n------------------------------------------------------------------\nYour code has been rated at 4.00/10 (previous run: 4.00/10, +0.00)\n\n",
-            "issues_found": 3
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "4db927c6-0eda-456c-825c-aee8c5921566",
-        "timestamp": "2026-01-06T23:31:58.600061",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\hello.py",
-            "input_prompt": "Analyse du fichier sandbox\\hello.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "39f2d99e-f646-4daf-af58-3b6a86915e13",
-        "timestamp": "2026-01-06T23:32:00.064109",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\test_bad.py",
-            "input_prompt": "Analyse du fichier sandbox\\test_bad.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "dac68137-5880-4824-8ae6-3ff0ac27f33a",
-        "timestamp": "2026-01-06T23:32:01.721515",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\test_hello.py",
-            "input_prompt": "Analyse du fichier sandbox\\test_hello.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "61f70eaf-cd2c-41d5-abb5-da3d5d378695",
-        "timestamp": "2026-01-06T23:32:01.727578",
+        "id": "test-id-3",
+        "timestamp": "2024-01-31T11:02:00",
         "agent": "Fixer",
         "model": "manual",
         "action": "FIX",
         "details": {
-            "file_fixed": "sandbox\\bad_code.py",
-            "input_prompt": "# Exemple de code volontairement mauvais\n\ndef myFunction(x,y):  # ❌ Mauvais nom (CamelCase au lieu de snake_case)\n  z = x+ y   # ❌ Mauvaise indentation + espaces incohérents\n  print(\"Result is: %s\" % z)   # ❌ Utilisation de % au lieu de f-string\n  return z\n\nunused_variable = 42   # ❌ Variable jamais utilisée\n",
-            "output_response": "# Exemple de code volontairement mauvais\n\ndef myFunction(x,y):    # ❌ Mauvais nom (CamelCase au lieu de snake_case)\n    z = x+ y     # ❌ Mauvaise indentation + espaces incohérents\n    print(f\"Result is: {z}\")     # ❌ Utilisation de % au lieu de f-string\n    return z\n\n     # ❌ Variable jamais utilisée\n"
+            "file_fixed": "test.py",
+            "input_prompt": "Code original",
+            "output_response": "Code corrigé"
         },
         "status": "SUCCESS"
     },
     {
-        "id": "ad19f0ca-8d46-422a-b701-683b519e9710",
-        "timestamp": "2026-01-06T23:36:53.337052",
-        "agent": "System",
-        "model": "bootstrap",
-        "action": "STARTUP",
-        "details": {
-            "message": "Target: sandbox"
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "57c363e9-cf71-4b96-99ba-e9ac44a41b31",
-        "timestamp": "2026-01-06T23:36:54.963343",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\bad_code.py",
-            "input_prompt": "Analyse du fichier sandbox\\bad_code.py",
-            "output_response": "\n-------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 4.00/10, +6.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "d2f6743f-b751-4753-a8ad-45493ba99849",
-        "timestamp": "2026-01-06T23:36:56.501732",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\hello.py",
-            "input_prompt": "Analyse du fichier sandbox\\hello.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "9b0a10c1-3c10-4e63-82df-9ea15d241c51",
-        "timestamp": "2026-01-06T23:36:57.769804",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\test_bad.py",
-            "input_prompt": "Analyse du fichier sandbox\\test_bad.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "c9c0e250-1cb2-4435-80a0-d4cddf1e4136",
-        "timestamp": "2026-01-06T23:36:59.052716",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\test_hello.py",
-            "input_prompt": "Analyse du fichier sandbox\\test_hello.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "519b9516-ff30-4ce0-a3a5-ccc0b51db692",
-        "timestamp": "2026-01-06T23:37:13.367206",
-        "agent": "System",
-        "model": "bootstrap",
-        "action": "STARTUP",
-        "details": {
-            "message": "Target: sandbox"
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "04fe39d4-65a0-47cc-b847-c1de9f24ef20",
-        "timestamp": "2026-01-06T23:37:15.004038",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\bad_code.py",
-            "input_prompt": "Analyse du fichier sandbox\\bad_code.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "25d4c716-6ef4-47da-976f-e4fca709eb04",
-        "timestamp": "2026-01-06T23:37:16.256569",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\hello.py",
-            "input_prompt": "Analyse du fichier sandbox\\hello.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "5cbf338c-a84a-4e00-bdc0-96ab844233de",
-        "timestamp": "2026-01-06T23:37:17.496430",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\test_bad.py",
-            "input_prompt": "Analyse du fichier sandbox\\test_bad.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "2dbbac0e-d5ac-426f-8f66-3c16736e52bd",
-        "timestamp": "2026-01-06T23:37:18.950314",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\test_hello.py",
-            "input_prompt": "Analyse du fichier sandbox\\test_hello.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "647ac4e5-5f8c-4605-8df9-c36e88b2941d",
-        "timestamp": "2026-01-06T23:38:15.554524",
-        "agent": "System",
-        "model": "bootstrap",
-        "action": "STARTUP",
-        "details": {
-            "message": "Target: sandbox"
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "17e8da29-1bc6-4aa1-b182-66422274ba2a",
-        "timestamp": "2026-01-06T23:38:17.142278",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\bad_code.py",
-            "input_prompt": "Analyse du fichier sandbox\\bad_code.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "45e32b32-bd04-4eb7-8e9a-fe8f8c3208f3",
-        "timestamp": "2026-01-06T23:38:18.522468",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\hello.py",
-            "input_prompt": "Analyse du fichier sandbox\\hello.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "2905b4ca-06de-44d4-b038-a49449b399f6",
-        "timestamp": "2026-01-06T23:38:20.241517",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\test_bad.py",
-            "input_prompt": "Analyse du fichier sandbox\\test_bad.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "527f556f-4708-44d2-ae2c-ee7b8ce8d0aa",
-        "timestamp": "2026-01-06T23:38:21.793082",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\test_hello.py",
-            "input_prompt": "Analyse du fichier sandbox\\test_hello.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "cdbb48d9-2a32-4eac-a44c-0ceb506e38f0",
-        "timestamp": "2026-01-06T23:38:22.829891",
+        "id": "test-id-4",
+        "timestamp": "2024-01-31T11:03:00",
         "agent": "Judge",
         "model": "pytest",
         "action": "EVALUATION",
         "details": {
-            "target_dir": "sandbox",
-            "input_prompt": "Pytest sur sandbox",
-            "output_response": "F.                                                                       [100%]\n================================== FAILURES ===================================\n____________________________ test_say_hello_wrong _____________________________\n\ncapsys = <_pytest.capture.CaptureFixture object at 0x00000241A9CD8CD0>\n\n    def test_say_hello_wrong(capsys):\n        # Appel de la fonction\n        say_hello(\"Imene\")\n        captured = capsys.readouterr()\n    \n        # \\u274c Erreur volontaire : on attend \"Bonjour\" au lieu de \"Hello\"\n>       assert \"Bonjour Imene\" in captured.out\nE       AssertionError: assert 'Bonjour Imene' in 'Hello Imene\\n'\nE        +  where 'Hello Imene\\n' = CaptureResult(out='Hello Imene\\n', err='').out\n\nsandbox\\test_bad.py:11: AssertionError\n=========================== short test summary info ===========================\nFAILED sandbox/test_bad.py::test_say_hello_wrong - AssertionError: assert 'Bo...\n1 failed, 1 passed in 0.11s\n",
+            "target_dir": "test",
+            "input_prompt": "Tests",
+            "output_response": "Résultats",
+            "tests_passed": true
+        },
+        "status": "SUCCESS"
+    },
+    {
+        "id": "913aebe7-c25f-406a-bd78-efb2f9727f18",
+        "timestamp": "2026-01-31T11:32:05.343984",
+        "agent": "System",
+        "model": "bootstrap",
+        "action": "STARTUP",
+        "details": {
+            "message": "Target: real_test_113205"
+        },
+        "status": "SUCCESS"
+    },
+    {
+        "id": "f5e8ae74-c7a9-4710-95fe-0eac8c3ca640",
+        "timestamp": "2026-01-31T11:32:06.772686",
+        "agent": "Auditor",
+        "model": "pylint",
+        "action": "CODE_ANALYSIS",
+        "details": {
+            "file_analyzed": "real_test_113205\\real_buggy.py",
+            "input_prompt": "Analyse du fichier real_test_113205\\real_buggy.py",
+            "output_response": "************* Module real_buggy\nreal_test_113205\\real_buggy.py:6:16: E0001: Parsing failed: 'unindent does not match any outer indentation level (<unknown>, line 6)' (syntax-error)\n",
+            "issues_found": 1
+        },
+        "status": "SUCCESS"
+    },
+    {
+        "id": "afdb1c7c-9af8-4ec6-99c6-7a7c03ff0634",
+        "timestamp": "2026-01-31T11:32:07.688966",
+        "agent": "Auditor",
+        "model": "pylint",
+        "action": "CODE_ANALYSIS",
+        "details": {
+            "file_analyzed": "real_test_113205\\test_real.py",
+            "input_prompt": "Analyse du fichier real_test_113205\\test_real.py",
+            "output_response": "************* Module test_real\nreal_test_113205\\test_real.py:2:0: E0001: Cannot import 'real_buggy' due to 'unindent does not match any outer indentation level (<unknown>, line 6)' (syntax-error)\nreal_test_113205\\test_real.py:1:0: W0611: Unused import pytest (unused-import)\n\n-----------------------------------\nYour code has been rated at 1.43/10\n\n",
+            "issues_found": 2
+        },
+        "status": "SUCCESS"
+    },
+    {
+        "id": "85e76f3e-3d2d-4df6-9819-ed92930ece38",
+        "timestamp": "2026-01-31T11:32:08.621881",
+        "agent": "Judge",
+        "model": "pytest",
+        "action": "EVALUATION",
+        "details": {
+            "target_dir": "real_test_113205",
+            "input_prompt": "Pytest sur real_test_113205",
+            "output_response": "\n=================================== ERRORS ====================================\n_ ERROR collecting Desktop/1CS/IGL/TP_IGL_Final_Version/Refactoring-Swarm-Equipe-35/real_test_113205/test_real.py _\nvenv\\Lib\\site-packages\\_pytest\\python.py:617: in _importtestmodule\n    mod = import_path(self.path, mode=importmode, root=self.config.rootpath)\nvenv\\Lib\\site-packages\\_pytest\\pathlib.py:567: in import_path\n    importlib.import_module(module_name)\nC:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1206: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1178: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1149: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:690: in _load_unlocked\n    ???\nvenv\\Lib\\site-packages\\_pytest\\assertion\\rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\nreal_test_113205\\test_real.py:2: in <module>\n    from real_buggy import mal_indente, autre_fonction\nE     File \"C:\\Users\\User\\Desktop\\1CS\\IGL\\TP_IGL_Final_Version\\Refactoring-Swarm-Equipe-35\\real_test_113205\\real_buggy.py\", line 6\nE       return result\nE                    ^\nE   IndentationError: unindent does not match any outer indentation level\n=========================== short test summary info ===========================\nERROR real_test_113205\\test_real.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 0.20s\n",
             "tests_passed": false
         },
         "status": "FAILURE"
     },
     {
-        "id": "d4ed29ae-b1cd-45ba-acd3-bc7d8852ba26",
-        "timestamp": "2026-01-06T23:40:41.666758",
+        "id": "857b831f-4a6e-4c5c-a435-084658130469",
+        "timestamp": "2026-01-31T12:05:32.591132",
         "agent": "System",
         "model": "bootstrap",
         "action": "STARTUP",
         "details": {
-            "message": "Target: sandbox"
+            "message": "Target: final_test_74087902"
         },
         "status": "SUCCESS"
     },
     {
-        "id": "17367886-69a7-4e7d-9add-9c784b9bbc54",
-        "timestamp": "2026-01-06T23:40:43.236453",
+        "id": "394bac74-00d6-41fb-84fd-26590e111d06",
+        "timestamp": "2026-01-31T12:05:33.590963",
         "agent": "Auditor",
         "model": "pylint",
         "action": "CODE_ANALYSIS",
         "details": {
-            "file_analyzed": "sandbox\\bad_code.py",
-            "input_prompt": "Analyse du fichier sandbox\\bad_code.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
+            "file_analyzed": "final_test_74087902\\simple.py",
+            "input_prompt": "Analyse du fichier final_test_74087902\\simple.py",
+            "output_response": "\n------------------------------------\nYour code has been rated at 10.00/10\n\n",
             "issues_found": 0
         },
         "status": "SUCCESS"
     },
     {
-        "id": "5b5b2f9c-5d9f-45fd-8752-9c0f40933b5c",
-        "timestamp": "2026-01-06T23:40:44.662876",
+        "id": "27944e62-959b-47d4-b72a-c5424d959f09",
+        "timestamp": "2026-01-31T12:05:34.468554",
         "agent": "Auditor",
         "model": "pylint",
         "action": "CODE_ANALYSIS",
         "details": {
-            "file_analyzed": "sandbox\\hello.py",
-            "input_prompt": "Analyse du fichier sandbox\\hello.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
+            "file_analyzed": "final_test_74087902\\test_simple.py",
+            "input_prompt": "Analyse du fichier final_test_74087902\\test_simple.py",
+            "output_response": "\n------------------------------------\nYour code has been rated at 10.00/10\n\n",
             "issues_found": 0
         },
         "status": "SUCCESS"
     },
     {
-        "id": "ba29125a-f6f3-46a7-ab7e-97f36036f520",
-        "timestamp": "2026-01-06T23:40:46.170103",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\test_bad.py",
-            "input_prompt": "Analyse du fichier sandbox\\test_bad.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "1553249c-165e-4351-b425-fceae81c2d14",
-        "timestamp": "2026-01-06T23:40:47.518561",
-        "agent": "Auditor",
-        "model": "pylint",
-        "action": "CODE_ANALYSIS",
-        "details": {
-            "file_analyzed": "sandbox\\test_hello.py",
-            "input_prompt": "Analyse du fichier sandbox\\test_hello.py",
-            "output_response": "\n--------------------------------------------------------------------\nYour code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)\n\n",
-            "issues_found": 0
-        },
-        "status": "SUCCESS"
-    },
-    {
-        "id": "0a884936-27f6-4908-9971-3c3b3d9a0b0f",
-        "timestamp": "2026-01-06T23:40:48.374133",
+        "id": "1f2ab0e2-b209-492d-99a1-18ec095efc15",
+        "timestamp": "2026-01-31T12:05:35.073834",
         "agent": "Judge",
         "model": "pytest",
         "action": "EVALUATION",
         "details": {
-            "target_dir": "sandbox",
-            "input_prompt": "Pytest sur sandbox",
-            "output_response": "F.                                                                       [100%]\n================================== FAILURES ===================================\n____________________________ test_say_hello_wrong _____________________________\n\ncapsys = <_pytest.capture.CaptureFixture object at 0x000001D55E268D00>\n\n    def test_say_hello_wrong(capsys):\n        # Appel de la fonction\n        say_hello(\"Imene\")\n        captured = capsys.readouterr()\n    \n        # \\u274c Erreur volontaire : on attend \"Bonjour\" au lieu de \"Hello\"\n>       assert \"Bonjour Imene\" in captured.out\nE       AssertionError: assert 'Bonjour Imene' in 'Hello Imene\\n'\nE        +  where 'Hello Imene\\n' = CaptureResult(out='Hello Imene\\n', err='').out\n\nsandbox\\test_bad.py:11: AssertionError\n=========================== short test summary info ===========================\nFAILED sandbox/test_bad.py::test_say_hello_wrong - AssertionError: assert 'Bo...\n1 failed, 1 passed in 0.11s\n",
-            "tests_passed": false
+            "target_dir": "final_test_74087902",
+            "input_prompt": "Pytest sur final_test_74087902",
+            "output_response": ".                                                                        [100%]\n1 passed in 0.02s\n",
+            "tests_passed": true
         },
-        "status": "FAILURE"
+        "status": "SUCCESS"
     }
 ]
